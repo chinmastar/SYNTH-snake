@@ -1,0 +1,6 @@
+{
+  "name": "Neon Rhythm Snake",
+  "description": "A combined music player and snake game with a dark neon aesthetic, featuring reactive visuals and game mechanics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
